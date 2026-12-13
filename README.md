@@ -1,9 +1,13 @@
 # Asistente Docente IA · Demo
 
-Demo en Python, sin dependencias, de la capa de recuperación de un
-asistente docente con IA: troceado estructural de documentos, búsqueda
-BM25 implementada desde cero y generación de un esqueleto de Situación de
-Aprendizaje **con citas a las fuentes**.
+Proyecto en desarrollo. Demo en Python, sin dependencias, de la capa de
+recuperación de un asistente docente centrado en la normativa educativa.
+El objetivo del asistente es auditar programaciones didácticas, ayudar a
+ajustarlas a la normativa vigente y resolver dudas sobre temarios y
+normativa **con citas a las fuentes**; como apoyo, también puede preparar
+el esqueleto de una Situación de Aprendizaje. Esta demo pública muestra la
+base que lo hace posible: troceado estructural de documentos y búsqueda
+BM25 implementada desde cero.
 
 > ⚠️ **Documentos de ejemplo inventados.** Los criterios (CE-EJ1…CE-EJ4) y
 > los textos son ficticios e imitan solo la forma de una wiki docente. No
@@ -18,6 +22,19 @@ Un asistente docente genérico inventa criterios, mezcla cursos y cita
 normativa que no existe. La solución no es un prompt más largo: es que el
 sistema **recupere primero de una base documental controlada y cite cada
 fragmento**, para que el docente pueda comprobar de dónde sale cada cosa.
+
+## Hacia dónde va
+
+- **Auditoría de programaciones didácticas**: contrastar una programación
+  con la normativa vigente y señalar qué hay que ajustar, citando la
+  fuente de cada observación.
+- **Consultas sobre temarios y normativa**: responder solo desde la base
+  documental controlada, con la cita visible.
+- **Apoyo a Situaciones de Aprendizaje**: usar ese mismo contexto citado
+  para prepararlas, sin inventar criterios.
+
+La demo actual implementa la recuperación con citas y el generador de
+esqueleto de SdA; la auditoría es la siguiente capa en desarrollo.
 
 ## Qué hace esta demo
 
