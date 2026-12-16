@@ -16,6 +16,17 @@ BM25 implementada desde cero.
 > (LOMLOE y la autonómica de Canarias) y de la wiki del departamento, y
 > todo documento generado debe contrastarse con la fuente oficial.
 
+## Licencia
+
+El código, las pruebas y la documentación original de esta demo se
+distribuyen bajo la [licencia Apache 2.0](LICENSE). Puedes usarlos,
+modificarlos y distribuirlos, también con fines comerciales, conforme a
+sus términos. El archivo [NOTICE](NOTICE) recoge la autoría.
+
+Los documentos de ejemplo son ficticios. Si alimentas el sistema con
+normativa oficial o documentos de un centro, esos textos conservan las
+condiciones de sus fuentes.
+
 ## El problema
 
 Un asistente docente genérico inventa criterios, mezcla cursos y cita
